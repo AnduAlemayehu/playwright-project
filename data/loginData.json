@@ -1,0 +1,21 @@
+[
+  {
+    "testName": "Valid login",
+    "email": "dean@gmail.com",
+    "password": "1234",
+    "expectedUrl": "https://procurement.dayeptc.org/dean",
+    "shouldPass": true
+  },
+  {
+    "testName": "Invalid password",
+    "email": "dean@gmail.com",
+    "password": "wrongpass",
+    "shouldPass": false
+  },
+  {
+    "testName": "Empty fields",
+    "email": "",
+    "password": "",
+    "shouldPass": false
+  }
+]
